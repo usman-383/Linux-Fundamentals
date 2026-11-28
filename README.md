@@ -89,7 +89,7 @@ Some commands and configuration details may differ on other Linux distributions.
 - [The Linux Command Line](https://linuxcommand.org/tlcl.php)
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/)
 - [Linux Kernel Documentation](https://www.kernel.org/doc/html/latest/)
-- [Kali Linux Docs](https://www.kali.org/docs/)
+- [Kali Linux Docs](https://www.kali.org/docs/)\n- [Kali Tools and Package Guide](Resources/Kali-Linux-Tools-and-Packages.md)\n- [Linux Package Reference](Resources/Linux-Package-Reference.md)
 - [Kali Linux Installation Guide](https://www.kali.org/docs/installation/)
 - [Ubuntu Help](https://help.ubuntu.com/)
 
