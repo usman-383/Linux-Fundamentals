@@ -1,28 +1,41 @@
 # 02 — Linux Installation and Environments
 
+## My Linux setup: Kali Linux
+**Kali Linux is the primary distribution I use for this Linux learning journey.** I use it as my hands-on Linux environment for practicing commands, learning system administration, completing labs, and exploring security fundamentals.
+
+The purpose of this module is to understand how Kali Linux and other Linux distributions can be installed and run. The installation methods below are general Linux options; the official Kali documentation is the main reference for my setup.
+
 ## Installation options
-- **Virtual machine:** Linux runs as a guest OS inside VirtualBox or VMware.
-- **Live USB:** boot Linux from removable media without installing it internally.
-- **Bare metal:** install Linux directly on the computer.
-- **Dual boot:** install multiple operating systems and select one at startup.
+- **Bare metal:** install Kali Linux directly on a computer.
+- **Virtual machine:** run Kali Linux as a guest operating system inside VirtualBox or VMware.
+- **Live USB:** boot Kali Linux from a USB drive without installing it to the internal disk.
+- **Dual boot:** install Kali Linux alongside another operating system and select one during startup.
 
 ## Important concepts
-BIOS/UEFI initializes hardware; a bootloader such as GRUB starts the kernel; partitions divide storage; filesystems organize data; mount points make filesystems accessible.
+- **BIOS/UEFI:** firmware that initializes hardware and starts the boot process.
+- **Bootloader:** software such as GRUB that loads the Linux kernel.
+- **Partition:** a logical division of a storage device.
+- **Filesystem:** the structure used to organize files and directories.
+- **Mount point:** a directory where a filesystem becomes accessible.
 
 ## Simplified boot sequence
 Firmware → bootloader → Linux kernel → initial userspace/system manager → services and login.
 
-## Before installing
+## Before installing Kali Linux
 1. Back up important files.
-2. Confirm hardware compatibility.
-3. Verify downloaded images when checksums/signatures are provided.
-4. Understand the target disk and partition layout.
-5. Keep recovery media available.
+2. Check the official Kali hardware and installation documentation.
+3. Download Kali Linux from the official website.
+4. Verify the downloaded image using the published checksum or signature instructions.
+5. Identify the correct target disk and understand the partition layout before making changes.
+6. Keep recovery media available.
 
-## Official resources
-- [Kali downloads](https://www.kali.org/get-kali/)
+## Official Kali Linux resources
+- [Kali Linux downloads](https://www.kali.org/get-kali/)
+- [Kali Linux installation documentation](https://www.kali.org/docs/installation/)
+- [Kali Linux documentation](https://www.kali.org/docs/)
+
+## Other Linux resources
 - [Ubuntu downloads](https://ubuntu.com/download)
-- [Kali installation docs](https://www.kali.org/docs/installation/)
 - [Ubuntu help](https://help.ubuntu.com/)
 
-A virtual machine is a good starting point for experimentation. Take a snapshot before risky changes.
+**Important:** Installing an operating system or changing partitions can erase data. Read each installation step carefully and make a verified backup before proceeding. For experimentation, a virtual machine and snapshot can provide a safer practice environment.
