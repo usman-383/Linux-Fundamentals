@@ -29,3 +29,19 @@ id student2
 On Debian-based systems, `adduser` is an interactive helper and `useradd` is a lower-level utility. The `-aG` combination appends supplementary groups; omitting `-a` with `-G` can replace existing supplementary groups.
 
 Use a disposable VM for account-management exercises. Never commit credentials to Git.
+
+
+## Kali Linux notes
+On current Kali installations, the normal workflow is to sign in with a regular user and use `sudo` for administrative tasks. Do not assume the account name is always `kali`; it depends on how the system was installed and configured.
+
+Check your account:
+```bash
+whoami
+id
+groups
+sudo -v
+```
+
+On Debian-based Kali systems, the `sudo` group is commonly used to grant administrative access. Group membership changes may require logging out and back in before they affect a new session.
+
+**Practice safely:** create test users only in a virtual machine or another system you administer. Never change the privileges of your everyday account without understanding the consequences.
