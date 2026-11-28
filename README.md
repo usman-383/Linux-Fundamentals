@@ -12,7 +12,8 @@ I am a Software Engineering student documenting my Linux learning journey. This 
 ## Learning roadmap
 | Module | Topics |
 |---|---|
-| 00. Kali Linux guide | Kali environment, APT, repositories, tools, safe labs |\n| 01. Introduction | Kernel, distributions, open source, architecture |
+| 00. Kali Linux guide | Kali environment, APT, repositories, tools, safe labs |
+| 01. Introduction | Kernel, distributions, open source, architecture |
 | 02. Installation | Kali Linux setup, installation options, boot process |
 | 03. File system | Directory hierarchy, paths, mounts |
 | 04. Basic commands | Navigation, files, text, search |
@@ -40,6 +41,9 @@ I am a Software Engineering student documenting my Linux learning journey. This 
 Resources/
 ```
 
+## Kali Linux learning path
+Start with the dedicated [Kali Linux Getting Started Guide](00-Kali-Linux-Getting-Started/README.md), then apply Kali-specific notes throughout the modules. The course teaches Linux administration first and introduces security tools gradually in authorized labs.
+
 ## How to study
 1. Read the topic explanation.
 2. Study command syntax and options.
@@ -64,7 +68,8 @@ Some commands and configuration details may differ on other Linux distributions.
 - Back up important data before changing storage, boot settings, or system configuration.
 
 ## Progress tracker
-- [ ] Kali Linux getting started guide\n- [ ] Introduction to Linux
+- [ ] Kali Linux getting started guide
+- [ ] Introduction to Linux
 - [ ] Installation and environments
 - [ ] Linux file system
 - [ ] Basic commands
