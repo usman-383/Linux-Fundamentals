@@ -35,3 +35,30 @@ stat file
 ```
 
 For directories, execute permission is needed to traverse them. Avoid using `chmod -R 777` as a general fix.
+
+
+## Kali Linux administration notes
+Kali is commonly used with a regular, non-root user account and `sudo` for individual administrative commands. Check your current identity and privileges:
+
+```bash
+whoami
+id
+sudo -l
+```
+
+Use `sudo` only when a task requires administrative privileges. Do not run your browser, editor, or security tools as root without a specific reason.
+
+## Special permission bits
+Linux also supports special permission bits:
+- **SUID (4):** an executable runs with the file owner's effective user ID, subject to system and filesystem behavior.
+- **SGID (2):** on executables it affects effective group identity; on directories, new entries commonly inherit the directory's group.
+- **Sticky bit (1):** on shared directories, users generally can remove only their own entries (or entries they own/manage as privileged users).
+
+Inspect these safely:
+```bash
+ls -ld /tmp
+stat /tmp
+find /usr/bin -perm -4000 -type f 2>/dev/null
+```
+
+The SUID search is for learning and auditing only. Do not change special permissions on system executables.
