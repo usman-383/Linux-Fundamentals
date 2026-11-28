@@ -19,3 +19,8 @@ Use official documentation for accuracy and books or tutorials for guided practi
 - *The Linux Command Line* — William Shotts.
 - *How Linux Works* — Brian Ward.
 - *Linux Bible* — Christopher Negus.
+
+## Package and tool references
+- [Linux Package Reference](Linux-Package-Reference.md) — common administration, networking, storage, and development packages.
+- [Kali Linux Tools and Package Guide](Kali-Linux-Tools-and-Packages.md) — Kali metapackages, security tools, installation workflow, and practice resources.
+- [Useful Linux and Kali Tools](Useful-Tools.md) — categorized quick reference.
