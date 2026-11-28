@@ -29,6 +29,7 @@ I am a Software Engineering student documenting my Linux learning journey. This 
 
 ## Repository structure
 ```text
+00-Kali-Linux-Getting-Started/
 01-Introduction-to-Linux/   02-Linux-Installation/
 03-Linux-File-System/       04-Basic-Linux-Commands/
 05-File-Permissions/        06-User-and-Group-Management/
