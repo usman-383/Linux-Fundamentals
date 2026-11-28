@@ -176,7 +176,7 @@ Never scan random public IP addresses or test someone else's Wi-Fi or website wi
 9. Security fundamentals and lab ethics.
 10. Introductory security tools in a controlled lab.
 
-## 13. Official Kali resources
+## 13. Packages, tools, and resources\nFor a categorized tool guide, package reference, and safe practice platforms, see [Kali Linux Tools and Package Guide](../Resources/Kali-Linux-Tools-and-Packages.md) and [Linux Package Reference](../Resources/Linux-Package-Reference.md). Check the official Kali tools catalog before installing a package.\n\n## 14. Official Kali resources
 - [Kali Linux Documentation](https://www.kali.org/docs/)
 - [Get Kali](https://www.kali.org/get-kali/)
 - [Kali Installation Guide](https://www.kali.org/docs/installation/)
@@ -184,7 +184,7 @@ Never scan random public IP addresses or test someone else's Wi-Fi or website wi
 - [Kali Metapackages](https://www.kali.org/docs/general-use/metapackages/)
 - [Kali Network Repositories](https://www.kali.org/docs/general-use/kali-linux-sources-list-repositories/)
 
-## 14. Getting-started checklist
+## 15. Getting-started checklist
 - [ ] Identify my Kali version and kernel.
 - [ ] Understand my user account and sudo permissions.
 - [ ] Learn navigation and file commands.
