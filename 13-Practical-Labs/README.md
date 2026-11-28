@@ -17,3 +17,9 @@ Complete each lab in a Linux environment. Record commands, results, observations
 - **Conclusion:** What did you learn?
 
 Use a disposable VM for exercises that change users, services, firewall rules, or storage.
+
+## Kali Linux-focused labs
+
+4. [Kali system orientation](Lab-08-Kali-System-Orientation.md)
+5. [APT and Kali tool packages](Lab-09-Kali-Package-Management.md)
+6. [Network inspection on Kali](Lab-10-Kali-Network-Inspection.md)
