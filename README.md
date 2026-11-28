@@ -7,11 +7,13 @@ A practical, beginner-friendly repository for learning Linux through concepts, t
 ## About
 I am a Software Engineering student documenting my Linux learning journey. This repository is my organized study notebook and practical reference. It focuses on understanding concepts, practicing commands, recording observations, and building useful tools.
 
+**My primary Linux environment is Kali Linux.** I use Kali Linux for my hands-on learning, command-line practice, and practical exercises. The examples in this repository are primarily written with Kali Linux in mind.
+
 ## Learning roadmap
 | Module | Topics |
 |---|---|
 | 01. Introduction | Kernel, distributions, open source, architecture |
-| 02. Installation | Kali, Ubuntu, virtual machines, boot process |
+| 02. Installation | Kali Linux setup, installation options, boot process |
 | 03. File system | Directory hierarchy, paths, mounts |
 | 04. Basic commands | Navigation, files, text, search |
 | 05. Permissions | Read, write, execute, chmod, ownership |
@@ -40,13 +42,18 @@ Resources/
 ## How to study
 1. Read the topic explanation.
 2. Study command syntax and options.
-3. Practice on your own Linux machine or a virtual machine.
+3. Practice on your Kali Linux system. Use a virtual machine when an exercise could affect important files or system settings.
 4. Record commands, outputs, and observations.
 5. Complete the related lab without looking at a solution first.
 6. Review mistakes and summarize what you learned.
 
-## Environment
-Examples primarily target Debian-based distributions such as Kali Linux and Ubuntu. Commands and configuration details may differ on other distributions.
+## Primary Linux environment
+- **Distribution:** Kali Linux
+- **Package manager:** APT
+- **Shell examples:** Bash
+- **Documentation focus:** Kali Linux and Debian-based systems
+
+Some commands and configuration details may differ on other Linux distributions. Where relevant, differences will be mentioned.
 
 ## Safety
 - Run administrative commands only on systems you own or are authorized to manage.
@@ -77,6 +84,7 @@ Examples primarily target Debian-based distributions such as Kali Linux and Ubun
 - [GNU Bash Manual](https://www.gnu.org/software/bash/manual/)
 - [Linux Kernel Documentation](https://www.kernel.org/doc/html/latest/)
 - [Kali Linux Docs](https://www.kali.org/docs/)
+- [Kali Linux Installation Guide](https://www.kali.org/docs/installation/)
 - [Ubuntu Help](https://help.ubuntu.com/)
 
 ## Author
@@ -84,4 +92,4 @@ Examples primarily target Debian-based distributions such as Kali Linux and Ubun
 GitHub: [@usman-383](https://github.com/usman-383)
 
 ---
-This repository is a work in progress. Notes and examples will be expanded as I learn and practice.
+This repository is a work in progress. Notes and examples will be expanded as I learn and practice using Kali Linux.
